@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset or working paper, please cite it using the metadata below."
+title: "Scalar Extremes and Figurative Overstatement: Pragmatic Functions and Discourse-Domain Stratification of Everyday Hyperbole Across a 4.84-Million-Sentence Multimodal English Corpus"
+authors:
+  - family-names: "Lee"
+    given-names: "Owen"
+    orcid: "https://orcid.org/0009-0003-8638-2870"
+    affiliation: "XO English Corpus Research Group"
+date-released: "2026-12-23"
+version: "1.0.0"
+license: "CC-BY-4.0"
+url: "https://www.xoenglish.com/research/hyperbole-pragmatics-corpus-study/"
+repository-code: "https://github.com/xoenglish/hyperbole-pragmatics-corpus"
+keywords:
+  - hyperbole
+  - pragmatics
+  - extreme-case-formulations
+  - corpus-linguistics
+  - conversation-analysis
+  - tesol
